@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criterios Pedagógicos de la Gamificación</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            color: #1f2937;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        .section-title {
+            border-left: 5px solid #3b82f6;
+            padding-left: 1rem;
+            font-weight: 700;
+            color: #1d4ed8;
+            margin-bottom: 1.5rem;
+        }
+        .table-header {
+            background-color: #eff6ff;
+            color: #1e40af;
+            font-weight: 600;
+        }
+        .resource-link {
+            display: block;
+            margin-bottom: 0.5rem;
+            white-space: normal; /* Permite que el texto del enlace se envuelva */
+        }
+        /* Estilo para el contenedor del iframe */
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            height: 500px; /* Altura fija para la visualización del documento */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto p-4 sm:p-8 max-w-6xl">
+
+        <header class="text-center py-6">
+            <h1 class="text-4xl font-extrabold text-blue-700 mb-2">Clase: Criterios Pedagógicos de la Gamificación</h1>
+            <p class="text-xl text-gray-600">Fundamentos Teóricos, Aplicación en la Guía y Niveles de Implementación</p>
+        </header>
+
+        <!-- SECCIÓN 1: TEORÍAS DEL JUEGO -->
+        <div class="card">
+            <h2 class="section-title text-2xl">
+                <i class="fas fa-dice mr-2"></i> 1. Características de las Teorías del Juego
+            </h2>
+            <p class="mb-4 text-gray-700">El juego es un elemento intrínseco de la cultura humana y proporciona el fundamento psicológico y pedagógico para su uso en la educación.</p>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                    <thead class="table-header">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Teórico</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Enfoque</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Característica Clave</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Caillois y Huizinga</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Sociocultural</td>
+                            <td class="px-6 py-4">Eje de la civilización y la cultura, orientado a la **diversión**.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Jean Piaget</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Desarrollo Cognitivo</td>
+                            <td class="px-6 py-4">Medio de **aprendizaje más efectivo** y auténtica expresión del niño.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap">Lev Vygotski</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Aprendizaje Social</td>
+                            <td class="px-6 py-4">Motor para el **desarrollo de habilidades comunicativas y afectivas**.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Jerome Bruner</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Andamiaje</td>
+                            <td class="px-6 py-4">Escenario estructuralmente favorable para el **andamiaje** (guía provisional para nuevos aprendizajes).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: TEORÍAS DE LA GAMIFICACIÓN -->
+        <div class="card">
+            <h2 class="section-title text-2xl">
+                <i class="fas fa-star mr-2"></i> 2. Características de las Teorías de la Gamificación (Motivación)
+            </h2>
+            <p class="mb-4 text-gray-700">La Gamificación aplica mecánicas lúdicas para promover la **motivación** y el compromiso, basándose principalmente en las teorías motivacionales.</p>
+            <ul class="list-disc ml-6 space-y-3 text-gray-700">
+                <li><strong class="text-blue-600">Motivación Intrínsica vs. Extrínsica:</strong> El diseño debe enfocarse en el **proceso y el logro** (intrínseca) más que solo en la recompensa (extrínseca), según la Teoría de la Autodeterminación (Deci & Ryan).</li>
+                <li><strong class="text-blue-600">Apelación a Necesidades:</strong> Utiliza sistemas de progreso visible (niveles, medallas) para apelar a las necesidades de **estima y reconocimiento** (Maslow).</li>
+                <li><strong class="text-blue-600">Objetivo Principal:</strong> Su fin es **motivar, promover el interés y generar significado**, no reemplazar el sistema de evaluación tradicional.</li>
+            </ul>
+        </div>
+
+        <!-- SECCIÓN 3: CRITERIOS PEDAGÓGICOS -->
+        <div class="card">
+            <h2 class="section-title text-2xl">
+                <i class="fas fa-book-reader mr-2"></i> 3. Relación con la Guía de Experiencias Gamificadas (Criterios Pedagógicos)
+            </h2>
+            <p class="mb-4 text-gray-700">La guía traduce los fundamentos teóricos en **Criterios Pedagógicos** para asegurar que la gamificación cumpla un fin educativo y no se limite a una aplicación superficial de puntos.</p>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                    <thead class="table-header">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Criterio Pedagógico Clave</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Fundamento Teórico Aplicado</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Aplicación Práctica / Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Objetivo Pedagógico</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Motivación (Deci & Ryan)</td>
+                            <td class="px-6 py-4">Combatir la baja motivación y generar significado en el contenido.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap">Integración Curricular y Narrativa</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Andamiaje (Bruner)</td>
+                            <td class="px-6 py-4">La narrativa crea una estructura cohesiva para integrar mecánicas y contenidos.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Diseño por Perfiles</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Taxonomía de Bartle</td>
+                            <td class="px-6 py-4">Diseñar mecánicas que satisfagan las distintas motivaciones de los jugadores (Triunfadores, Exploradores, Sociables, Competitivos).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Transparencia y Voluntariedad</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Autodeterminación (Deci & Ryan)</td>
+                            <td class="px-6 py-4">La participación debe ser voluntaria y las reglas deben ser claras, fomentando la autonomía.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 4: EJEMPLOS DE IMPLEMENTACIÓN (Nuevo orden) -->
+        <div class="card">
+            <h2 class="section-title text-2xl">
+                <i class="fas fa-layer-group mr-2"></i> 4. Ejemplos de Implementación (Niveles)
+            </h2>
+            <p class="mb-4 text-gray-700">Los recursos adjuntos ejemplifican los diferentes niveles de complejidad y alcance de la gamificación. Puedes acceder a ellos directamente en los enlaces.</p>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                    <thead class="table-header">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Nivel de Gamificación</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Recursos de Ejemplo</th>
+                            <th class="px-6 py-3 text-left text-xs uppercase tracking-wider">Justificación Pedagógica (Actualizada)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">1. Aprendizaje Basado en Juegos (ABJ)</td>
+                            <td class="px-6 py-4">
+                                <a href="https://abarrios-crypto.github.io/Detective_Patogenesis/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">DetectivePatogenesis.html</a>
+                                <a href="https://abarrios-crypto.github.io/Hemogame_Batalla/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">hemogame.html</a>
+                            </td>
+                            <td class="px-6 py-4">Son **juegos completos y estructurados** (alta fidelidad) donde el contenido es el mecanismo central. Se usan para **diagnóstico, inmersión (onboarding) o evaluación profunda**, no solo repaso. Hemogame, en este contexto, funciona como el ABJ de inmersión para la unidad temática Pokhematology.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">2. Microgamificación</td>
+                            <td class="px-6 py-4">
+                                <a href="https://abarrios-crypto.github.io/Pares_FxRiesgo/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">PARES.html</a>
+                            </td>
+                            <td class="px-6 py-4">Intervención corta (ej. 5-15 min) con una **mecánica única y sencilla** (juego de memoria), diseñada para **repaso puntual** o el cierre de un concepto. Su objetivo es el refuerzo.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">3. Gamificación de una Unidad Temática</td>
+                            <td class="px-6 py-4">
+                                <a href="https://abarrios-crypto.github.io/PokHematology_SNAP/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">Pokhematology.html</a>
+                            </td>
+                            <td class="px-6 py-4">Sistema con una **narrativa oficial** (`Expedición Celular`) e índice de progreso que une varias sesiones o un módulo completo.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">4. Gamificación de un Curso Completo</td>
+                            <td class="px-6 py-4">
+                                <a href="https://abarrios-crypto.github.io/DreamLAB_Patolog-aCl-nicaGamificada/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">DreamLAB.html (Diseño Completo)</a>
+                                <a href="https://abarrios-crypto.github.io/Generador_DreamLAB/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">Generador de Recompensas</a>
+                                <a href="https://abarrios-crypto.github.io/ControldeMandoPCII_Estudiante/" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-medium resource-link">Control de Mando del Estudiante</a>
+                            </td>
+                            <td class="px-6 py-4">Nivel más robusto y escalable, con seguimiento de progreso, múltiples fases de evaluación y una narrativa extensa para una asignatura o período largo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 5: CRITERIOS DE EVALUACIÓN (Nuevo orden) -->
+        <div class="card">
+            <h2 class="section-title text-2xl">
+                <i class="fas fa-chart-line mr-2"></i> 5. Evaluación y Medición de la Experiencia Gamificada
+            </h2>
+            <p class="mb-4 text-gray-700">La evaluación en gamificación va más allá de la calificación y se centra en el monitoreo continuo para mejorar la experiencia y el proceso de aprendizaje.</p>
+            
+            <div class="space-y-4">
+                <div>
+                    <h3 class="text-xl font-semibold text-blue-700 mb-1">Doble Propósito de la Evaluación</h3>
+                    <ul class="list-disc ml-6 space-y-2 text-gray-700">
+                        <li><strong class="text-blue-600">Evaluación del Desempeño:</strong> Medir si la actividad motivó o reveló patrones de respuesta, centrándose en el avance de los objetivos pedagógicos.</li>
+                        <li><strong class="text-blue-600">Evaluación del Proceso:</strong> Analizar la respuesta de los estudiantes a las mecánicas y la fluidez de la estructura general (<a href="https://drive.google.com/file/d/1ahJvF2DoSV_xHS7n5piMukYVUxH21TlN/view?usp=sharing" target="_blank" class="text-red-500 underline font-bold">usabilidad</a>, <a href="https://drive.google.com/file/d/1ahJvF2DoSV_xHS7n5piMukYVUxH21TlN/view?usp=sharing" target="_blank" class="text-red-500 underline font-bold">engagement</a>).</li>
+                    </ul>
+                </div>
+
+                <!-- Iframe para el documento de referencia (Usabilidad/Engagement) -->
+                <div class="mt-6 border-t pt-4 border-gray-200">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Documento de Referencia (Usabilidad & Engagement)</h3>
+                    <div class="iframe-container">
+                        <iframe 
+                            src="https://drive.google.com/file/d/1ahJvF2DoSV_xHS7n5piMukYVUxH21TlN/preview" 
+                            width="100%" 
+                            height="100%" 
+                            allow="autoplay"
+                            title="Documento de Usabilidad y Engagement"
+                            class="rounded-lg shadow-lg border-4 border-blue-300"
+                            frameborder="0"
+                        ></iframe>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-2">Documento incrustado: Contiene información detallada sobre la evaluación del proceso (usabilidad y engagement).</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-blue-700 mb-1">Monitoreo y Transparencia</h3>
+                    <ul class="list-disc ml-6 space-y-2 text-gray-700">
+                        <li><strong class="text-blue-600">Evaluación Continua:</strong> Sistematizar los datos y resultados después de cada sesión (monitoreo en tiempo real) para detectar fallas o áreas de mejora en la experiencia.</li>
+                        <li><strong class="text-blue-600">Diferenciación:</strong> La gamificación es un <strong class="text-red-500">complemento</strong> que promueve el interés; **no debe reemplazar el modelo de evaluación tradicional** de la asignatura.</li>
+                        <li><strong class="text-blue-600">Cierre Reflexivo:</strong> Incluir la autoevaluación del participante y la retroalimentación de la comunidad educativa (padres, directivas) al finalizar el ciclo.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center py-6 text-gray-500 text-sm">
+            <p>© 2025 | Adriana A. Barrios Rodríguez | Diplomado en Gamificación en Entornos Digitales para la Docencia Universitaria | UAS | SAU | DGES | Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
